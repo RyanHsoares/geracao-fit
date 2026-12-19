@@ -183,6 +183,7 @@ nav a:hover{color:#fff;background:#1d1d20}
 /* trial */
 .trial{background:var(--or);color:#140a00}
 .trial h2 em{color:#fff}
+.trial .kick::before{background:#140a00}
 .steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-top:30px;counter-reset:s}
 .step{background:#140a00;color:#fff;border-radius:22px;padding:22px}
 .step::before{counter-increment:s;content:counter(s,decimal-leading-zero);display:block;font:900 34px Montserrat,sans-serif;color:var(--or);line-height:1}
@@ -191,14 +192,15 @@ nav a:hover{color:#fff;background:#1d1d20}
 .trial .cta .btn{background:#140a00;border-color:#140a00;color:#fff}
 .trial .cta .btn.line{background:transparent;color:#140a00;border-color:#140a00}
 /* team */
-.team{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:34px}
+.team{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px}
+@media(min-width:700px){.team{gap:16px}}
 .mb{border-radius:24px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
-.mb .ph{aspect-ratio:4/3;background:linear-gradient(160deg,#1b1b1e,#0f0f11);display:grid;place-items:center;position:relative}
-.mb .ph span{font:900 74px Montserrat,sans-serif;color:var(--or);line-height:1}
-.mb .ph i{position:absolute;bottom:10px;right:12px;font:600 11px Inter,sans-serif;font-style:normal;color:#8f8a84}
-.mb div:last-child{padding:16px 18px}
-.mb b{display:block;font:800 19px Montserrat,sans-serif;text-transform:uppercase}
-.mb small{font:700 12px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--or2)}
+.mb .ph{aspect-ratio:3/4;background:linear-gradient(160deg,#1b1b1e,#0f0f11);display:grid;place-items:center;position:relative}
+.mb .ph span{font:900 clamp(40px,10vw,74px) Montserrat,sans-serif;color:var(--or);line-height:1}
+.mb .ph i{position:absolute;bottom:8px;left:0;right:0;text-align:center;font:600 10px Inter,sans-serif;font-style:normal;color:#8f8a84}
+.mb div:last-child{padding:12px 12px 14px}
+.mb b{display:block;font:800 clamp(14px,3.6vw,19px) Montserrat,sans-serif;text-transform:uppercase}
+.mb small{font:700 clamp(10px,2.6vw,12px) Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--or2)}
 /* visit */
 .vgrid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.vgrid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
